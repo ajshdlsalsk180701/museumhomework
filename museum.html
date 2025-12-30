@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Aurora Sanal Müzesi – Koridor</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="museum-page theme-light">
+<header class="site-header">
+    <div class="nav-inner">
+        <div class="logo">Aurora Virtual Museum</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Lobi</a></li>
+                <li><a href="#corridor">Koridor</a></li>
+                <li><a href="artist.html">Sanatçılar</a></li>
+            </ul>
+        </nav>
+        <div class="nav-right"></div>
+    </div>
+</header>
+
+
+<main>
+    <section id="corridor">
+        <h1 class="section-title">Ana Sergi Koridoru</h1>
+        <p class="section-sub">
+            Sağ sol yön tuşlarını kullanarak hareket edebilirsiniz.
+        </p>
+
+        <div class="corridor-shell">
+            <!-- kamera + duvar -->
+            <div class="corridor-camera" id="corridorCamera">
+                <div class="corridor-wall" id="corridorWall">
+                    <!-- JS buraya 3 tablo çerçevesi ekleyecek -->
+                </div>
+            </div>
+
+            <!-- ok butonları -->
+            <div class="corridor-arrows">
+                <button class="arrow-btn" id="prevWall" aria-label="Önceki duvar">&lsaquo;</button>
+                <button class="arrow-btn" id="nextWall" aria-label="Sonraki duvar">&rsaquo;</button>
+            </div>
+
+            <div id="wallIndicator" class="page-indicator"></div>
+            <div class="hint">
+                Klavyendeki ← → tuşlarıyla da koridoru döndürebilirsin. Tablolara tıklayınca detay penceresi açılır.
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- TABLO MODALI -->
+<div class="modal-backdrop" id="artModal">
+    <div class="modal">
+        <div class="modal-img-wrap">
+            <img id="modalImage" src="" alt="">
+            <button class="modal-close" id="modalClose" aria-label="Kapat">&times;</button>
+        </div>
+        <div class="modal-body">
+            <div class="modal-title" id="modalTitle"></div>
+            <div class="modal-meta-line" id="modalArtist"></div>
+            <div class="modal-meta-line" id="modalYear"></div>
+            <div class="modal-meta-line" id="modalMuseum"></div>
+            <div class="modal-desc" id="modalDesc"></div>
+            <div class="modal-critic" id="modalCritic"></div>
+            <div class="modal-actions">
+                <a class="modal-button" id="modalDownload" href="#" download>Resmi indir (temsili)</a>
+                <button class="modal-button" id="modalMoreBtn">Sanatçı hakkında</button>
+            </div>
+            <div class="modal-extra" id="modalExtra"></div>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <div class="footer-inner">
+        <div>&copy; 2025 Aurora Sanal Müzesi – Koridor</div>
+        <div>Bu sayfa: 3D koridor, tablolar ve bilgi pencereleri</div>
+    </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

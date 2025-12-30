@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Aurora Sanal Müzesi – Lobi</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="lobby-page">
+<header class="site-header">
+    <div class="nav-inner">
+        <div class="logo">Aurora Virtual Museum</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Lobi</a></li>
+                <li><a href="museum.html">Müzeye Gir</a></li>
+                <li><a href="#about">Hakkında</a></li>
+                <li><a href="artist.html">Sanatçılar</a></li>
+            </ul>
+        </nav>
+        <div class="nav-right"></div>
+    </div>
+</header>
+
+
+<main id="top">
+    <section class="hero">
+        <div class="hero-text">
+            <div class="hero-sub">dijital lobi</div>
+            <h1 class="hero-title">Aurora Sanal Müzesi</h1>
+            <p>
+                .
+            </p>
+            <p>
+                .
+            </p>
+            <div class="hero-actions">
+                <a href="museum.html">
+                    <button class="btn-primary">Müzeye Gir</button>
+                </a>
+                <button class="btn-secondary" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">
+                    Sanatçılar
+                </button>
+            </div>
+        </div>
+
+        <div class="lobby-card" aria-hidden="true">
+            <div class="lobby-wall"></div>
+            <div class="lobby-floor"></div>
+            <div class="lobby-frames">
+                <div class="lobby-frame"></div>
+                <div class="lobby-frame"></div>
+                <div class="lobby-frame"></div>
+            </div>
+            <div class="lobby-light"></div>
+            <div class="lobby-label">Lobi – ÖNİZLEME</div>
+        </div>
+    </section>
+
+    <section id="about" class="info-block">
+        <h2>Müzenin Yapısı</h2>
+        <p>
+            Bu sanal müze, klasik müzecilik anlayışını dijital dünyanın olanaklarıyla birleştirerek ziyaretçilere yenilikçi bir kültürel deneyim sunmayı amaçlar. Gerçek sanat eserlerinden oluşan koleksiyonumuz, ayrıntılı açıklamalar, sanatçı biyografileri, eleştirmen yorumları ve interaktif ögelerle desteklenmiştir. Kullanıcılar, üç boyutlu bir müze ortamında özgürce dolaşabilir, eserleri yakından inceleyebilir ve sanatın tarihsel, estetik ve kültürel bağlamına dair kapsamlı bilgilere erişebilir. Müze deneyiminin kişiselleştirilebilir olması, her ziyaretçinin kendi zevkine uygun bir atmosfer yaratmasına olanak tanır. Bu proje, sanatın dijital çağda nasıl yeniden şekillendiğini göstermek ve herkesin erişebileceği bir bilgi alanı oluşturmak amacıyla geliştirilmiştir.
+        </p>
+    </section>
+
+    <section id="subscribe-card" class="subscribe-card">
+        <h2>Güncellemeler</h2>
+        <p>
+            Yeni sanal odalar eklendiğinde haberdar olmak istersen, e-posta adresini yazabilirsin.
+            Bu form sadece görsel amaçlıdır, gerçek kayıt yapmaz.
+        </p>
+        <form id="subscribeForm">
+            <div class="form-row">
+                <label for="name">Ad Soyad</label>
+                <input id="name" type="text" placeholder="Örn. Ayşe Yılmaz">
+                <label for="email">E-posta</label>
+                <input id="email" type="email" placeholder="sen@example.com" required>
+                <button class="btn-primary" type="submit">Abone Ol</button>
+                <div class="form-note">
+                </div>
+            </div>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <div class="footer-inner">
+        <div>&copy; 2025 Aurora Sanal Müzesi – Lobi</div>
+        <div>İletişim: aurora.museum@example.com</div>
+    </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
